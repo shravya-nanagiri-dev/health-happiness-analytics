@@ -1,0 +1,9 @@
+streamlit>=1.28
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+scikit-learn>=1.3
+statsmodels>=0.14
+
+# Optional: enable LSTM forecasting in the app
+# tensorflow>=2.13
